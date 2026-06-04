@@ -1,9 +1,18 @@
 h1 {
-  color: blue;
+  color: green;
   background-color: none;
-  border: none;
+  border: 1px;
 }
 
 p {
-  color: red;
+  color: green;
+  font: arial;
+  size:12px;
+
+}
+div {
+  color: green;
+  font: arial;
+  size:12px;
+
 }
